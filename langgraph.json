@@ -1,0 +1,5 @@
+{
+  "graphs": {
+    "postgres_chatbot": "chatbot.langgraph_flow:postgres_chatbot"
+  }
+}

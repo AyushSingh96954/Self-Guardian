@@ -1,0 +1,31 @@
+# --- Core Frameworks ---
+fastapi
+uvicorn
+
+# --- LangGraph + LangChain ---
+langgraph
+langchain
+langchain-core
+langchain-google-genai
+
+# --- Database & ORM ---
+SQLAlchemy
+psycopg2-binary
+
+# --- Data Validation & Environment ---
+python-dotenv
+pydantic
+
+# --- Date & Time Utilities ---
+python-dateutil
+
+# --- Google SDK Warning Suppression ---
+google-api-core
+
+# --- Optional but Recommended ---
+requests
+tqdm
+
+# --- (If you use Jupyter / Testing) ---
+ipykernel
+pytest
